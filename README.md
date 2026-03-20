@@ -23,7 +23,8 @@ Currently building systems that combine **ML + LLMs + real-world deployment**.
 
 ## 🚀 Featured Projects
 
-## 🏦 AI Credit Risk Decision Engine
+## 🏦 AI Credit Risk Decision Engine 
+  live link:- https://intellicredit-gmcbtyhacq6ozughqosgyo.streamlit.app/
 
 🔗 https://github.com/your-username/credintel
 
