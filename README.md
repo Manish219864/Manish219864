@@ -26,7 +26,7 @@ Currently building systems that combine **ML + LLMs + real-world deployment**.
 ## 🏦 AI Credit Risk Decision Engine 
   live link:- https://intellicredit-gmcbtyhacq6ozughqosgyo.streamlit.app/
 
-🔗 https://github.com/Manish219864/credintel
+🔗 [https://github.com/Manish219864/credintel](https://github.com/Manish219864/Intellicredit)
 
 * Designed an ML-based system for borrower risk evaluation
 * Built data pipelines for financial analysis
