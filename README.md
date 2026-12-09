@@ -26,7 +26,7 @@ Currently building systems that combine **ML + LLMs + real-world deployment**.
 ## 🏦 AI Credit Risk Decision Engine 
   live link:- https://intellicredit-gmcbtyhacq6ozughqosgyo.streamlit.app/
 
-🔗 [https://github.com/Manish219864/credintel](https://github.com/Manish219864/Intellicredit)
+🔗 (https://github.com/Manish219864/Intellicredit)
 
 * Designed an ML-based system for borrower risk evaluation
 * Built data pipelines for financial analysis
@@ -37,7 +37,7 @@ Currently building systems that combine **ML + LLMs + real-world deployment**.
 
 ## 🎯 AI Interview Intelligence System (NLP + CV + LLM)
 
-🔗 https://github.com/Manish219864/interview-ai
+🔗 https://github.com/Manish219864/AI-Interview
 
 * Developed real-time facial emotion detection (OpenCV + DeepFace)
 * Built NLP/LLM-based interview evaluation system
