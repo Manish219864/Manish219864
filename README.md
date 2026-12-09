@@ -26,7 +26,7 @@ Currently building systems that combine **ML + LLMs + real-world deployment**.
 ## 🏦 AI Credit Risk Decision Engine 
   live link:- https://intellicredit-gmcbtyhacq6ozughqosgyo.streamlit.app/
 
-🔗 https://github.com/your-username/credintel
+🔗 https://github.com/Manish219864/credintel
 
 * Designed an ML-based system for borrower risk evaluation
 * Built data pipelines for financial analysis
@@ -37,7 +37,7 @@ Currently building systems that combine **ML + LLMs + real-world deployment**.
 
 ## 🎯 AI Interview Intelligence System (NLP + CV + LLM)
 
-🔗 https://github.com/your-username/interview-ai
+🔗 https://github.com/Manish219864/interview-ai
 
 * Developed real-time facial emotion detection (OpenCV + DeepFace)
 * Built NLP/LLM-based interview evaluation system
@@ -48,7 +48,7 @@ Currently building systems that combine **ML + LLMs + real-world deployment**.
 
 ## 📊 GenAI Financial Assistant
 
-🔗 https://github.com/your-username/genai-finance
+🔗 https://github.com/Manish219864/genai-finance
 
 * Built AI-powered financial analytics platform
 * Processed transaction data using Python & SQL
