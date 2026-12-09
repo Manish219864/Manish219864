@@ -48,7 +48,7 @@ Currently building systems that combine **ML + LLMs + real-world deployment**.
 
 ## 📊 GenAI Financial Assistant
 
-🔗 https://github.com/Manish219864/genai-finance
+🔗 https://github.com/Manish219864/GenAi-Financial
 
 * Built AI-powered financial analytics platform
 * Processed transaction data using Python & SQL
