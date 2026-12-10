@@ -41,6 +41,21 @@ My core areas of work include:
 
 ---
 
+### 🛡️ HealthGuardAI — Healthcare Claims Validation
+🏆 **Technocrats Hackathon 2025 (National-Level Finalist | Duo Project)** — [Verify Official Certificate](https://verification.givemycertificate.com/v/fe2577f1-b009-4cb1-92fb-cdc58f532914)
+
+- Built the AI/ML anomaly detection component to detect unusual claim amounts and duplicate billing patterns, achieving **91.4% precision**
+- Designed ML-based validation workflows to flag potentially abnormal healthcare billing records for structured review
+- **Tech Stack:** Python, Machine Learning, Anomaly Detection, Data Analysis
+
+<details>
+<summary>📄 Preview Technocrats Hackathon 2025 Finalist Certificate</summary>
+<br>
+<img src="./technocrats_finallist_certificate.jpg" alt="Technocrats Hackathon 2025 Finalist Certificate - Manish Jha" width="600">
+</details>
+
+---
+
 ### 📊 GenAI Financial Assistant — Financial Analytics Platform
 🔗 [GitHub Repository](https://github.com/Manish219864/GenAi-Financial)
 
@@ -70,9 +85,9 @@ My core areas of work include:
 
 ---
 
-## 🏆 Achievements & Communities
+## 🏆 Achievements & Certifications
 
-- **Technocrats Hackathon Finalist (National Level):** Built *HealthGuardAI* (duo project), an ML anomaly detection system for healthcare claims validation achieving **91.4% precision**
+- **Technocrats Hackathon 2025:** National-level finalist ([Verify Certificate](https://verification.givemycertificate.com/v/fe2577f1-b009-4cb1-92fb-cdc58f532914))
 - **Google Cloud Innovator Program:** Selected for the Cloud & AI Track
 - **Ideathon:** Top 10 finalist among 100+ teams
 - **ISRO IIRS:** Certified in Remote Sensing & Image Analysis
