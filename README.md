@@ -1,97 +1,88 @@
 # Hi, I'm Manish Jha 👋
 
-### AI / Machine Learning Engineer (LLM • RAG • NLP)
+### Python, Machine Learning & Backend Developer | Applied AI & Data Analytics
 
-📍 Pune, India
-🎓 Final Year B.Tech CSE (AI & ML)
+📍 Maharashtra, India  
+🎓 B.Tech in Computer Science Engineering (AI & ML), DY Patil University (2022–2026)  
+🌐 [Portfolio](https://portfolio-manish-jha.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/manish-jha-91664027b/)
 
 ---
 
 ## 🧠 About Me
 
-Final-year AI/ML student focused on building **production-ready AI systems** using machine learning and modern LLM frameworks.
+Computer Science (AI & ML) graduate focused on building **data-driven analytical solutions, ML pipelines, and backend web applications** using Python, SQL, and applied Generative AI.
 
-I specialize in:
+My core areas of work include:
 
-* Retrieval-Augmented Generation (RAG)
-* NLP-based systems
-* Full-stack AI applications (Django + React)
-
-Currently building systems that combine **ML + LLMs + real-world deployment**.
+- **Machine Learning & Data Analytics:** Forecasting, anomaly detection, model benchmarking, and data preprocessing
+- **Applied Generative AI & Document Pipelines:** Automated PDF/OCR extraction, RAG workflows, and structured reporting
+- **Backend & Deployment:** Building and deploying REST APIs and interactive dashboards with Python frameworks
 
 ---
 
 ## 🚀 Featured Projects
 
-## 🏦 AI Credit Risk Decision Engine 
-  live link:- https://intellicredit-gmcbtyhacq6ozughqosgyo.streamlit.app/
+### 📈 DemandIQ — Retail Demand Forecasting
+🔗 [Live Demo](https://demandiq-ylu0.onrender.com/) | [GitHub Repository](https://github.com/Manish219864/DemandIQ)
 
-🔗 (https://github.com/Manish219864/Intellicredit)
-
-* Designed an ML-based system for borrower risk evaluation
-* Built data pipelines for financial analysis
-* Deployed interactive dashboard using Streamlit
-* Generated explainable insights for decision transparency
+- Processed **3M+ records** across 54 stores and 33 product families, incorporating calendar and external features into a forecasting pipeline
+- Benchmarked regression models and deployed an **XGBoost** pipeline with preprocessing, achieving **94.99% R²** on 26,730 test records
+- **Tech Stack:** Python, Pandas, Scikit-learn, XGBoost, Flask, Gunicorn
 
 ---
 
-## 🎯 AI Interview Intelligence System (NLP + CV + LLM)
+### 🏦 CredIntel (Intellicredit) — AI-Powered Credit Analysis
+🔗 [Live Demo](https://intellicredit-gmcbtyhacq6ozughqosgyo.streamlit.app/) | [GitHub Repository](https://github.com/Manish219864/Intellicredit)
 
-🔗 https://github.com/Manish219864/AI-Interview
-
-* Developed real-time facial emotion detection (OpenCV + DeepFace)
-* Built NLP/LLM-based interview evaluation system
-* Implemented automated feedback generation
-* Full-stack architecture using React + Django
-
----
-
-## 📊 GenAI Financial Assistant
-
-🔗 https://github.com/Manish219864/GenAi-Financial
-
-* Built AI-powered financial analytics platform
-* Processed transaction data using Python & SQL
-* Generated insights and dashboards using Power BI
+- Built a multi-stage document processing pipeline to extract financial data from PDF statements using `pdfplumber`, OCR, and LLM-assisted parsing
+- Computed financial risk indicators and flagged inconsistencies to support structured credit risk evaluation
+- Integrated the **Groq API** for automated analysis and deployed an interactive **Streamlit + Plotly** dashboard
+- **Tech Stack:** Python, Pandas, pdfplumber, OCR, Groq API, Streamlit, Plotly
 
 ---
 
-# 🧰 Tech Stack
+### 📊 GenAI Financial Assistant — Financial Analytics Platform
+🔗 [GitHub Repository](https://github.com/Manish219864/GenAi-Financial)
 
-**Languages:** Python, C++, SQL
-**AI/ML:** Scikit-learn, OpenCV, DeepFace, NLP
-**LLM:** LangChain, RAG, FAISS, Embeddings
-**Backend:** Django, Flask, REST APIs
-**Frontend:** React.js
-**Tools:** Git, Docker, AWS S3, Streamlit
+- Queried and aggregated structured financial transaction records using **Python & SQL** to detect spending anomalies and reconciliation gaps
+- Integrated LLM-assisted summarization over SQL query outputs to generate structured financial insights and risk summaries
+- **Tech Stack:** Python, SQL, SQLite, PostgreSQL, Generative AI, Data Analytics
 
 ---
 
-# 🧪 What I'm Currently Working On
+## 🌍 Open Source Contribution
 
-* Building a **RAG-based AI assistant**
-* Improving **LLM-based evaluation systems**
-* Exploring **production deployment of AI models**
-
----
-
-# 🌐 Developer Communities
-
-* Google Cloud Innovator
-* Google Developer Program Member
-* Google Cloud & NVIDIA Developer Community
-* Google I/O 2026 Participant
+### 🗺️ Mesa-Geo (Project Mesa) — [GitHub PR #321](https://github.com/mesa/mesa-geo/pull/321)
+- Introduced a `PropertyLayer` abstraction to separate raster data handling from spatial grid logic inside `RasterLayer` while preserving backward compatibility
+- Authored unit tests for `PropertyLayer` and validated the test suite using **Pytest**
+- **Tech Stack:** Python, Object-Oriented Design, NumPy, Pytest, Geospatial Computing
 
 ---
 
-# 📫 Connect With Me
+## 🧰 Tech Stack
 
-* 💼 LinkedIn: https://www.linkedin.com/in/manish-jha-91664027b/
-* 💻 GitHub: https://github.com/Manish219864
-* 🌐 Google Developer Profile: https://developers.google.com/profile/u/manish1609
+- **Languages:** Python, SQL, JavaScript
+- **Machine Learning & Data Analytics:** Scikit-learn, XGBoost, Pandas, NumPy, PyTorch, TensorFlow, NLP, OCR, Anomaly Detection
+- **Generative AI:** LangChain, RAG, Groq API, Llama 3, Prompt Engineering, Vector Embeddings, FAISS
+- **Backend & APIs:** Django, Django REST Framework, Flask, FastAPI, Gunicorn, REST APIs
+- **Databases & Cloud:** PostgreSQL, SQLite, Docker, Google Cloud, Render, Git, GitHub
+- **Testing & Visualization:** Pytest, Object-Oriented Design, Streamlit, Plotly, React.js
 
 ---
 
-# ⚡ Fun Fact
+## 🏆 Achievements & Communities
 
-I enjoy building AI systems that solve real-world problems — especially in finance, automation, and analytics.
+- **Technocrats Hackathon Finalist (National Level):** Built *HealthGuardAI* (duo project), an ML anomaly detection system for healthcare claims validation achieving **91.4% precision**
+- **Google Cloud Innovator Program:** Selected for the Cloud & AI Track
+- **Ideathon:** Top 10 finalist among 100+ teams
+- **ISRO IIRS:** Certified in Remote Sensing & Image Analysis
+- **Google Developer Program:** [Developer Profile](https://developers.google.com/profile/u/manish1609)
+
+---
+
+## 📫 Connect With Me
+
+- 🌐 **Portfolio:** [portfolio-manish-jha.vercel.app](https://portfolio-manish-jha.vercel.app/)
+- 💼 **LinkedIn:** [linkedin.com/in/manish-jha-91664027b](https://www.linkedin.com/in/manish-jha-91664027b/)
+- 💻 **GitHub:** [github.com/Manish219864](https://github.com/Manish219864)
+- 📧 **Email:** mjha31018@gmail.com
