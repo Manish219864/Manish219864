@@ -110,10 +110,9 @@ My core areas of work include:
 
 ## 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=Manish219864&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
+![Manish's GitHub Stats](https://github-stats-extended.vercel.app/api?username=Manish219864&show_icons=true&theme=tokyonight&hide_border=false)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Manish219864&theme=tokyonight&hide_border=false&layout=compact)
-
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Manish219864&theme=tokyonight&hide_border=false&layout=compact)
 ---
 
 ## 🏆 Achievements & Certifications
