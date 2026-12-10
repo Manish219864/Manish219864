@@ -114,13 +114,33 @@ My core areas of work include:
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Manish219864&theme=tokyonight&hide_border=false&layout=compact)
 ---
-
 ## 🏆 Achievements & Certifications
 
-- **Technocrats Hackathon 2025:** National-level finalist ([Verify Certificate](https://verification.givemycertificate.com/v/fe2577f1-b009-4cb1-92fb-cdc58f532914))
+- **Technocrats Hackathon 2025:** National-level finalist — [Verify Certificate](https://verification.givemycertificate.com/v/fe2577f1-b009-4cb1-92fb-cdc58f532914)
+
+- **ISRO IIRS — Remote Sensing and Digital Image Analysis:** Completed 24-hour online course (Aug–Sep 2024) — [Verify on IIRS](https://certificate.iirs.gov.in) *(UID: `f873bd7960bfc5e4256c7b9a2d452848`)*
+  <details>
+  <summary>📄 Preview ISRO IIRS Certificate</summary>
+  <br>
+  <img src="./isro-iirs-certificate.jpg" alt="ISRO IIRS Remote Sensing and Digital Image Analysis Certificate - Manish Jha" width="600">
+  </details>
+
+- **GDG on Campus Solution Challenge (Powered by Hack2skill):** Certificate of Achievement *(ID: `2025H2S01GSC-106306`)*
+  <details>
+  <summary>📄 Preview Solution Challenge Certificate</summary>
+  <br>
+  <img src="./gdg-solution-challenge.jpg" alt="GDG on Campus Solution Challenge Certificate - Manish Jha" width="600">
+  </details>
+
+- **IBM SkillsBuild — Getting Started with Artificial Intelligence:** Earned digital credential badge
+  <details>
+  <summary>🏅 Preview IBM SkillsBuild Badge</summary>
+  <br>
+  <img src="./ibm-ai-badge.png" alt="IBM SkillsBuild Getting Started with Artificial Intelligence Badge" width="250">
+  </details>
+
 - **Google Cloud Innovator Program:** Selected for the Cloud & AI Track
 - **Ideathon:** Top 10 finalist among 100+ teams
-- **ISRO IIRS:** Certified in Remote Sensing & Image Analysis
 - **Google Developer Program:** [Developer Profile](https://developers.google.com/profile/u/manish1609)
 
 ---
